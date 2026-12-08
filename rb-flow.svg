@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1C1206"/>
+      <stop offset="1" stop-color="#0A0703"/>
+    </linearGradient>
+    <linearGradient id="or" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FCD34D"/>
+      <stop offset="1" stop-color="#F7931A"/>
+    </linearGradient>
+    <radialGradient id="glowbg" cx="0.5" cy="0.2" r="0.7">
+      <stop offset="0" stop-color="#F7931A" stop-opacity="0.2"/>
+      <stop offset="1" stop-color="#F7931A" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="800" rx="28" fill="url(#bg)"/>
+  <rect width="600" height="800" rx="28" fill="url(#glowbg)"/>
+  <rect x="1.5" y="1.5" width="597" height="797" rx="27" fill="none" stroke="#F7931A" stroke-opacity="0.35" stroke-width="3"/>
+  <text x="300" y="72" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="800" fill="#FFF7ED">Research Workflow</text>
+  <text x="300" y="100" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="600" fill="#FDBA74">From raw candles to a saved report</text>
+  <line x1="96" y1="150" x2="96" y2="590" stroke="url(#or)" stroke-width="3" stroke-dasharray="2 8" stroke-linecap="round"/>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <g transform="translate(0 130)">
+      <circle cx="96" cy="34" r="22" fill="#1C1206" stroke="url(#or)" stroke-width="3"/><text x="96" y="41" text-anchor="middle" font-size="18" font-weight="800" fill="#FCD34D">1</text>
+      <rect x="132" y="2" width="410" height="64" rx="14" fill="#130C05" stroke="#F7931A" stroke-opacity="0.4" stroke-width="2"/>
+      <text x="152" y="30" font-size="17" font-weight="700" fill="#FFF7ED">Data</text>
+      <text x="152" y="52" font-size="13" fill="#A8A29E">Binance public BTC/USDT candles, cached locally</text>
+    </g>
+    <g transform="translate(0 205)">
+      <circle cx="96" cy="34" r="22" fill="#1C1206" stroke="url(#or)" stroke-width="3"/><text x="96" y="41" text-anchor="middle" font-size="18" font-weight="800" fill="#FCD34D">2</text>
+      <rect x="132" y="2" width="410" height="64" rx="14" fill="#130C05" stroke="#F7931A" stroke-opacity="0.4" stroke-width="2"/>
+      <text x="152" y="30" font-size="17" font-weight="700" fill="#FFF7ED">Analyze</text>
+      <text x="152" y="52" font-size="13" fill="#A8A29E">EMA, RSI, MACD, trend rules, support/resistance</text>
+    </g>
+    <g transform="translate(0 280)">
+      <circle cx="96" cy="34" r="22" fill="#1C1206" stroke="url(#or)" stroke-width="3"/><text x="96" y="41" text-anchor="middle" font-size="18" font-weight="800" fill="#FCD34D">3</text>
+      <rect x="132" y="2" width="410" height="64" rx="14" fill="#130C05" stroke="#F7931A" stroke-opacity="0.4" stroke-width="2"/>
+      <text x="152" y="30" font-size="17" font-weight="700" fill="#FFF7ED">Backtest</text>
+      <text x="152" y="52" font-size="13" fill="#A8A29E">6 strategies with fees and slippage</text>
+    </g>
+    <g transform="translate(0 355)">
+      <circle cx="96" cy="34" r="22" fill="#1C1206" stroke="url(#or)" stroke-width="3"/><text x="96" y="41" text-anchor="middle" font-size="18" font-weight="800" fill="#FCD34D">4</text>
+      <rect x="132" y="2" width="410" height="64" rx="14" fill="#130C05" stroke="#F7931A" stroke-opacity="0.4" stroke-width="2"/>
+      <text x="152" y="30" font-size="17" font-weight="700" fill="#FFF7ED">Validate</text>
+      <text x="152" y="52" font-size="13" fill="#A8A29E">Walk-forward testing, equity and drawdown</text>
+    </g>
+    <g transform="translate(0 430)">
+      <circle cx="96" cy="34" r="22" fill="#1C1206" stroke="url(#or)" stroke-width="3"/><text x="96" y="41" text-anchor="middle" font-size="18" font-weight="800" fill="#FCD34D">5</text>
+      <rect x="132" y="2" width="410" height="64" rx="14" fill="#130C05" stroke="#F7931A" stroke-opacity="0.4" stroke-width="2"/>
+      <text x="152" y="30" font-size="17" font-weight="700" fill="#FFF7ED">Ask AI</text>
+      <text x="152" y="52" font-size="13" fill="#A8A29E">Free models that only read RaadBit's own data</text>
+    </g>
+    <g transform="translate(0 505)">
+      <circle cx="96" cy="34" r="22" fill="url(#or)"/><text x="96" y="41" text-anchor="middle" font-size="18" font-weight="800" fill="#1C1206">6</text>
+      <rect x="132" y="2" width="410" height="64" rx="14" fill="#1F1508" stroke="url(#or)" stroke-width="2"/>
+      <text x="152" y="30" font-size="17" font-weight="700" fill="#FFF7ED">Report</text>
+      <text x="152" y="52" font-size="13" fill="#A8A29E">Immutable snapshot (SHA-256), CSV and PDF</text>
+    </g>
+  </g>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <g transform="translate(60 610)">
+      <rect width="230" height="92" rx="16" fill="#130C05" stroke="#F7931A" stroke-opacity="0.45" stroke-width="2"/>
+      <text x="115" y="48" text-anchor="middle" font-size="34" font-weight="800" fill="url(#or)">184</text>
+      <text x="115" y="74" text-anchor="middle" font-size="14" fill="#A8A29E">automated tests</text>
+    </g>
+    <g transform="translate(310 610)">
+      <rect width="230" height="92" rx="16" fill="#130C05" stroke="#F7931A" stroke-opacity="0.45" stroke-width="2"/>
+      <text x="115" y="48" text-anchor="middle" font-size="34" font-weight="800" fill="url(#or)">0</text>
+      <text x="115" y="74" text-anchor="middle" font-size="14" fill="#A8A29E">trades placed · ever</text>
+    </g>
+  </g>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">
+    <rect x="60" y="730" width="240" height="38" rx="19" fill="none" stroke="#F7931A" stroke-opacity="0.5" stroke-width="2"/>
+    <text x="180" y="754" text-anchor="middle" fill="#FDBA74">Windows + Android</text>
+    <rect x="320" y="730" width="220" height="38" rx="19" fill="url(#or)"/>
+    <text x="430" y="754" text-anchor="middle" fill="#1C1206" font-weight="800">Not financial advice</text>
+  </g>
+</svg>
