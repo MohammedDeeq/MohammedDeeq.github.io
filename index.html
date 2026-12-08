@@ -77,6 +77,7 @@ h1,h2,h3{font-family:var(--display);line-height:1.08;text-wrap:balance;margin:0}
 .feats li{display:flex;gap:10px;align-items:baseline}
 .feats li::before{content:"";flex:none;width:8px;height:8px;border-radius:2px;background:var(--c);box-shadow:0 0 8px var(--c);transform:translateY(-1px)}
 .app[data-app="bs"]{--c:var(--pink)} .app[data-app="mx"]{--c:var(--purple)} .app[data-app="mf"]{--c:var(--mfc)} .app[data-app="yb"]{--c:var(--lime)} .app[data-app="ai"]{--c:var(--sky)}
+.app[data-app="rb"]{--c:#f7931a}
 .app .tag{color:var(--c)}
 .status{font-family:var(--mono);font-size:12px;color:var(--muted);border:1px solid var(--line);border-radius:6px;padding:3px 8px}
 .gallery{min-width:0;display:grid;gap:12px}
@@ -106,7 +107,7 @@ footer{padding-block:24px 40px;color:var(--muted);font-size:14px;display:flex;fl
 <div class="wrap">
   <header class="top">
     <span class="brand"><b>MohammedDeeq</b> · Hadaaftimo, Somalia</span>
-    <nav class="menu" aria-label="Projects"><a href="#bs-h">BeautySom</a><a href="#mx-h">MXCHAT</a><a href="#mf-h">Mofixtool</a><a href="#yb-h">YoolBot</a><a href="#ai-h">AI Bot</a><a href="#c-h">Contact</a></nav>
+    <nav class="menu" aria-label="Projects"><a href="#bs-h">BeautySom</a><a href="#mx-h">MXCHAT</a><a href="#mf-h">Mofixtool</a><a href="#yb-h">YoolBot</a><a href="#ai-h">AI Bot</a><a href="#rb-h">RaadBit</a><a href="#c-h">Contact</a></nav>
   </header>
 
   <section class="hero">
@@ -257,6 +258,29 @@ footer{padding-block:24px 40px;color:var(--muted);font-size:14px;display:flex;fl
         <figure><img src="ai-auto.jpg" alt="AI Trading Bot automation: scan, analyze, score, send" loading="lazy"><figcaption>Automation</figcaption></figure>
       </div>
       <div class="nav"><button type="button" data-t="t-ai" data-d="-1" aria-label="Previous AI Trading Bot image">‹</button><button type="button" data-t="t-ai" data-d="1" aria-label="Next AI Trading Bot image">›</button></div>
+    </div>
+  </section>
+
+  <section class="app" data-app="rb" aria-labelledby="rb-h">
+    <div class="info">
+      <span class="tag">Desktop + Android · Research</span>
+      <h2 id="rb-h">RaadBit</h2>
+      <p>A Bitcoin (BTC/USDT) research and backtesting app. It tests trading ideas on real historical data and saves the results as reports. It never places a trade.</p>
+      <ul class="feats">
+        <li>Live dashboard with EMA 20/50/200, RSI and MACD</li>
+        <li>6 strategies with fees, slippage and walk-forward testing</li>
+        <li>Trend, support/resistance and Fear &amp; Greed Index</li>
+        <li>AI research assistant on free models, using only RaadBit's data</li>
+        <li>Locked reports with CSV/PDF export, plus an Android app over Wi-Fi</li>
+      </ul>
+      <div class="row"><span class="status">React · TypeScript · FastAPI · Python</span><span class="status">Demo on request</span></div>
+    </div>
+    <div class="gallery">
+      <div class="track" id="t-rb" tabindex="0" aria-label="RaadBit overview">
+        <figure><img src="rb-overview.svg" alt="RaadBit overview: dashboard and main features" loading="lazy"><figcaption>Overview</figcaption></figure>
+        <figure><img src="rb-flow.svg" alt="RaadBit research workflow, from data to report" loading="lazy"><figcaption>Research workflow</figcaption></figure>
+      </div>
+      <div class="nav"><button type="button" data-t="t-rb" data-d="-1" aria-label="Previous RaadBit image">‹</button><button type="button" data-t="t-rb" data-d="1" aria-label="Next RaadBit image">›</button></div>
     </div>
   </section>
 
