@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Mohammed Ahmed Hassan · Vibe Coding Engineer</title>
-<meta name="description" content="Vibe Coding Engineer from Somalia. BeautySom, MXCHAT, Mofixtool, YoolBot and AI Trading Bot. Request a demo on WhatsApp.">
+<meta name="description" content="Vibe Coding Engineer from Somalia. BeautySom, MXCHAT, Mofixtool, YoolBot, AI Trading Bot and RaadBit. Request a demo on WhatsApp.">
 <meta property="og:title" content="Mohammed Ahmed Hassan · Vibe Coding Engineer">
-<meta property="og:description" content="Real apps for Somalia, built fast with AI. 5 projects: BeautySom, MXCHAT, Mofixtool, YoolBot, AI Trading Bot.">
+<meta property="og:description" content="Real apps for Somalia, built fast with AI. 6 projects: BeautySom, MXCHAT, Mofixtool, YoolBot, AI Trading Bot, RaadBit.">
 <meta property="og:image" content="https://mohammeddeeq.github.io/avatar.jpg">
 <meta property="og:url" content="https://mohammeddeeq.github.io/">
 <meta name="theme-color" content="#0a0716">
@@ -99,6 +99,18 @@ h1,h2,h3{font-family:var(--display);line-height:1.08;text-wrap:balance;margin:0}
 .socials{display:flex;flex-wrap:wrap;gap:10px}
 .socials a{font-family:var(--mono);font-size:14px;padding:8px 14px;border-radius:10px;background:var(--chip);text-decoration:none}
 .socials a:hover{color:var(--cyan)}
+.eco{border-top:1px solid var(--line);padding-block:56px;display:grid;gap:20px;scroll-margin-top:16px}
+.eco h2{font-size:clamp(28px,4vw,40px);letter-spacing:-.02em}
+.eco > p{margin:0;color:var(--muted);max-width:64ch}
+.groups{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.group{border:1px solid var(--line);border-radius:16px;padding:16px;background:rgba(20,16,38,.6);display:grid;gap:12px;align-content:start}
+.group h3{font-size:15px;font-family:var(--mono);font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:var(--cyan)}
+.proj{display:grid;gap:4px}
+.proj b{font-family:var(--display);font-size:17px}
+.proj span{font-size:14px;color:var(--muted)}
+.kind{justify-self:start;font-family:var(--mono);font-size:11px;padding:2px 8px;border-radius:6px;background:var(--chip);color:var(--muted)}
+.kind.live{color:var(--green)} .kind.idea{color:var(--pink)}
+.legend{font-size:13px;color:var(--muted);margin:0}
 footer{padding-block:24px 40px;color:var(--muted);font-size:14px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
@@ -107,7 +119,7 @@ footer{padding-block:24px 40px;color:var(--muted);font-size:14px;display:flex;fl
 <div class="wrap">
   <header class="top">
     <span class="brand"><b>MohammedDeeq</b> · Hadaaftimo, Somalia</span>
-    <nav class="menu" aria-label="Projects"><a href="#bs-h">BeautySom</a><a href="#mx-h">MXCHAT</a><a href="#mf-h">Mofixtool</a><a href="#yb-h">YoolBot</a><a href="#ai-h">AI Bot</a><a href="#rb-h">RaadBit</a><a href="#c-h">Contact</a></nav>
+    <nav class="menu" aria-label="Projects"><a href="#bs-h">BeautySom</a><a href="#mx-h">MXCHAT</a><a href="#mf-h">Mofixtool</a><a href="#yb-h">YoolBot</a><a href="#ai-h">AI Bot</a><a href="#rb-h">RaadBit</a><a href="#eco-h">Ecosystem</a><a href="#c-h">Contact</a></nav>
   </header>
 
   <section class="hero">
@@ -268,7 +280,8 @@ footer{padding-block:24px 40px;color:var(--muted);font-size:14px;display:flex;fl
       <p>A Bitcoin (BTC/USDT) research and backtesting app. It tests trading ideas on real historical data and saves the results as reports. It never places a trade.</p>
       <ul class="feats">
         <li>Live dashboard with EMA 20/50/200, RSI and MACD</li>
-        <li>6 strategies with fees, slippage and walk-forward testing</li>
+        <li>7 strategies with fees, slippage and walk-forward testing</li>
+        <li>Robustness checks on every test: t-stat and a 30% hold-out</li>
         <li>Trend, support/resistance and Fear &amp; Greed Index</li>
         <li>AI research assistant on free models, using only RaadBit's data</li>
         <li>Locked reports with CSV/PDF export, plus an Android app over Wi-Fi</li>
@@ -282,6 +295,35 @@ footer{padding-block:24px 40px;color:var(--muted);font-size:14px;display:flex;fl
       </div>
       <div class="nav"><button type="button" data-t="t-rb" data-d="-1" aria-label="Previous RaadBit image">‹</button><button type="button" data-t="t-rb" data-d="1" aria-label="Next RaadBit image">›</button></div>
     </div>
+  </section>
+
+  <section class="eco" aria-labelledby="eco-h">
+    <span class="eyebrow">How the projects connect</span>
+    <h2 id="eco-h">Related Projects &amp; Developer Portfolio</h2>
+    <p>Every project is its own repository with its own docs. The trading tools share ideas, not code; the other apps stand on their own.</p>
+    <div class="groups">
+      <div class="group">
+        <h3>Trading research</h3>
+        <div class="proj"><b>RaadBit</b><span>BTC/USDT research &amp; backtesting. Research only, never trades.</span><span class="kind live">working app</span></div>
+        <div class="proj"><b>YoolBot</b><span>Smart-money copy-trading research on paper, separate from RaadBit.</span><span class="kind live">working app · paper mode</span></div>
+        <div class="proj"><b>AI Trading Bot</b><span>Telegram signals. Next step: indicators from real candles, as in RaadBit.</span><span class="kind idea">potential integration</span></div>
+      </div>
+      <div class="group">
+        <h3>AI apps</h3>
+        <div class="proj"><b>MXCHAT</b><span>Multi-model AI chat. Could become a chat front-end for research questions.</span><span class="kind idea">potential integration</span></div>
+        <div class="proj"><b>MatchMind AI</b><span>Football statistics and match probabilities. A separate use case.</span><span class="kind">in development</span></div>
+      </div>
+      <div class="group">
+        <h3>Products</h3>
+        <div class="proj"><b>BeautySom</b><span>Somali beauty e-commerce: customer, POS and admin apps.</span><span class="kind">independent</span></div>
+        <div class="proj"><b>Mofixtool</b><span>Open-source phone repair and diagnostics.</span><span class="kind">independent · open source</span></div>
+      </div>
+      <div class="group">
+        <h3>Open-source credit</h3>
+        <div class="proj"><b>awesome-chatgpt-trading</b><span>RaadBit&rsquo;s Trend + Vol Target strategy and its t-stat / hold-out checks were inspired by it and written independently.</span><a class="kind live" href="https://github.com/51bodila/awesome-chatgpt-trading" target="_blank" rel="noopener">in use · MIT / CC BY 4.0 · @51bodila</a></div>
+      </div>
+    </div>
+    <p class="legend">&ldquo;Potential integration&rdquo; means an idea that is not built yet. None of these projects is part of anyone else&rsquo;s project.</p>
   </section>
 
   <section class="contact" aria-labelledby="c-h">
