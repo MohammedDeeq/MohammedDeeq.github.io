@@ -78,6 +78,9 @@ h1,h2,h3{font-family:var(--display);line-height:1.08;text-wrap:balance;margin:0}
 .feats li::before{content:"";flex:none;width:8px;height:8px;border-radius:2px;background:var(--c);box-shadow:0 0 8px var(--c);transform:translateY(-1px)}
 .app[data-app="bs"]{--c:var(--pink)} .app[data-app="mx"]{--c:var(--purple)} .app[data-app="mf"]{--c:var(--mfc)} .app[data-app="yb"]{--c:var(--lime)} .app[data-app="ai"]{--c:var(--sky)}
 .app[data-app="rb"]{--c:#f7931a}
+.app[data-app="qw"]{--c:#2dd4bf}
+.status.wip{color:#2dd4bf;border-color:rgba(45,212,191,.5);display:inline-flex;align-items:center;gap:6px}
+.status.wip i{width:7px;height:7px;border-radius:50%;background:#2dd4bf;box-shadow:0 0 8px #2dd4bf}
 .app .tag{color:var(--c)}
 .status{font-family:var(--mono);font-size:12px;color:var(--muted);border:1px solid var(--line);border-radius:6px;padding:3px 8px}
 .gallery{min-width:0;display:grid;gap:12px}
@@ -119,7 +122,7 @@ footer{padding-block:24px 40px;color:var(--muted);font-size:14px;display:flex;fl
 <div class="wrap">
   <header class="top">
     <span class="brand"><b>MohammedDeeq</b> · Hadaaftimo, Somalia</span>
-    <nav class="menu" aria-label="Projects"><a href="#bs-h">BeautySom</a><a href="#mx-h">MXCHAT</a><a href="#mf-h">Mofixtool</a><a href="#yb-h">YoolBot</a><a href="#ai-h">AI Bot</a><a href="#rb-h">RaadBit</a><a href="#eco-h">Ecosystem</a><a href="#c-h">Contact</a></nav>
+    <nav class="menu" aria-label="Projects"><a href="#bs-h">BeautySom</a><a href="#mx-h">MXCHAT</a><a href="#mf-h">Mofixtool</a><a href="#yb-h">YoolBot</a><a href="#ai-h">AI Bot</a><a href="#rb-h">RaadBit</a><a href="#qw-h">Qwen Lab</a><a href="#eco-h">Ecosystem</a><a href="#c-h">Contact</a></nav>
   </header>
 
   <section class="hero">
@@ -297,6 +300,29 @@ footer{padding-block:24px 40px;color:var(--muted);font-size:14px;display:flex;fl
     </div>
   </section>
 
+  <section class="app" data-app="qw" aria-labelledby="qw-h">
+    <div class="info">
+      <span class="tag">AI research · Open model</span>
+      <h2 id="qw-h">Qwen Reasoning Lab</h2>
+      <p>A research project to make an open Qwen model better at reasoning, maths and code, using only free tools and free GPUs. The goal is a model that runs on its own, with no paid AI API.</p>
+      <ul class="feats">
+        <li>Base model chosen by a real test on a free Colab GPU</li>
+        <li>Fine-tuning with LoRA, then reasoning training with GRPO</li>
+        <li>Every result compared with the original model, same tests</li>
+        <li>Rewards only correct answers, not long ones</li>
+        <li>Planned: a local, OpenAI-compatible API</li>
+      </ul>
+      <div class="row"><span class="status wip"><i></i>Work in progress · phases 0–2 done</span><span class="status">Python · Unsloth · Hugging Face · Colab</span></div>
+    </div>
+    <div class="gallery">
+      <div class="track" id="t-qw" tabindex="0" aria-label="Qwen Reasoning Lab overview">
+        <figure><img src="qw-progress.svg" alt="Qwen Reasoning Lab roadmap: phases 0 to 2 done, dataset engineering next" loading="lazy"><figcaption>Roadmap</figcaption></figure>
+        <figure><img src="qw-gate.svg" alt="Free GPU test results on a Colab Tesla T4 for Qwen3.5-4B and Qwen3-4B Thinking" loading="lazy"><figcaption>Free GPU test</figcaption></figure>
+      </div>
+      <div class="nav"><button type="button" data-t="t-qw" data-d="-1" aria-label="Previous Qwen Reasoning Lab image">‹</button><button type="button" data-t="t-qw" data-d="1" aria-label="Next Qwen Reasoning Lab image">›</button></div>
+    </div>
+  </section>
+
   <section class="eco" aria-labelledby="eco-h">
     <span class="eyebrow">How the projects connect</span>
     <h2 id="eco-h">Related Projects &amp; Developer Portfolio</h2>
@@ -312,6 +338,7 @@ footer{padding-block:24px 40px;color:var(--muted);font-size:14px;display:flex;fl
         <h3>AI apps</h3>
         <div class="proj"><b>MXCHAT</b><span>Multi-model AI chat. Could become a chat front-end for research questions.</span><span class="kind idea">potential integration</span></div>
         <div class="proj"><b>MatchMind AI</b><span>Football statistics and match probabilities. A separate use case.</span><span class="kind">in development</span></div>
+        <div class="proj"><b>Qwen Reasoning Lab</b><span>Improving an open Qwen model at zero cost, with free GPUs only.</span><span class="kind">in development</span></div>
       </div>
       <div class="group">
         <h3>Products</h3>
